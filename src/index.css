@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #2a2a2a;
+    background-image: 
+      radial-gradient(circle at 25% 25%, rgba(255, 255, 255, 0.2) 1%, transparent 1%),
+      radial-gradient(circle at 75% 75%, rgba(255, 255, 255, 0.2) 1%, transparent 1%);
+    background-size: 50px 50px;
+    font-family: 'Georgia', serif;
+  }
+}
+
+@layer components {
+  .page-transition {
+    transition-property: all;
+    transition-duration: 300ms;
+    transition-timing-function: ease-in-out;
+  }
+  
+  .vintage-border {
+    border-width: 4px;
+    border-color: black;
+    box-shadow: 8px 8px 0px 0px rgba(0,0,0,0.3);
+  }
+}
